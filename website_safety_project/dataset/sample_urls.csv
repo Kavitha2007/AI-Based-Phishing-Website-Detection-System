@@ -1,0 +1,11 @@
+url,label
+http://google.com,0
+https://www.facebook.com,0
+http://login-secure-update.xyz,1
+http://mybank-security123.com,1
+https://example.org,0
+http://very-long-domain-name-with-lots-of-hyphens-and-numbers-12345.com,1
+http://update-paypal.com,1
+https://secure.example.com,0
+http://free-stuff-get-now.xyz,1
+https://bank.example.com/login,0
